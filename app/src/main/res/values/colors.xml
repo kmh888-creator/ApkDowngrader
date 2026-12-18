@@ -1,0 +1,5 @@
+<resources>
+    <color name="ok">#2E7D32</color>
+    <color name="warn">#C62828</color>
+    <color name="textSecondary">#757575</color>
+</resources>
